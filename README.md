@@ -3,6 +3,7 @@
 # What Downstream Scores Miss in Point-Cloud Self-Supervised Learning (NeurIPS 2026 Spotlight)
 
 [![NeurIPS 2026 Spotlight (Top 1.28%)](https://img.shields.io/badge/NeurIPS%202026-Spotlight%20(Top%201.28%25)%20%F0%9F%8F%86-gold)](https://kohsukeide.github.io/projects/what-scores-miss/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08992-b31b1b)](https://arxiv.org/abs/2612.08992)
 [![Project Page](https://img.shields.io/badge/Project-Page-orange)](https://kohsukeide.github.io/projects/what-scores-miss/)
 [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
